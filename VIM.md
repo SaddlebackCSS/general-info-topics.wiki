@@ -57,28 +57,6 @@ text must always be included.  For modified versions a few restrictions apply.
 The license is GPL compatible, you may compile Vim with GPL libraries and
 distribute it.
 
-
-## Sponsoring ##
-
-Fixing bugs and adding new features takes a lot of time and effort.  To show
-your appreciation for the work and motivate Bram and others to continue
-working on Vim please send a donation.
-
-Since Bram is back to a paid job the money will now be used to help children
-in Uganda.  See `runtime/doc/uganda.txt`.  But at the same time donations
-increase Bram's motivation to keep working on Vim!
-
-For the most recent information about sponsoring look on the Vim web site:
-	http://www.vim.org/sponsor/
-
-
-## Compiling ##
-
-If you obtained a binary distribution you don't need to compile Vim.  If you
-obtained a source distribution, all the stuff for compiling Vim is in the
-`src` directory.  See `src/INSTALL` for instructions.
-
-
 ## Installation ##
 
 See one of these files for system-specific instructions:
@@ -91,11 +69,6 @@ See one of these files for system-specific instructions:
 	README_vms.txt		VMS
 
 There are more `README_*.txt` files, depending on the distribution you used.
-
-
-## Contributing ##
-
-If you would like to help making Vim better, see the `CONTRIBUTING.md` file.
 
 
 ## Information ##
